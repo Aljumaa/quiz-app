@@ -1,1 +1,19 @@
 @import "./components/navigation.css";
+@import "./components/header.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: #1f2937;
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
