@@ -21,3 +21,7 @@ footer nav a {
   background-color: #e2e2e2;
   padding: 6px 12px;
 }
+
+footer nav a.activ {
+  background-color: #414141;
+}
