@@ -1,0 +1,35 @@
+h2 {
+  margin: 10px 0;
+}
+
+.card {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #fafafa;
+  margin: 25px;
+  position: relative;
+}
+
+.answer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.answer div {
+  border: 1px solid #9ca3af;
+  border-radius: 8px;
+  padding: 6px 12px;
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+.bookmark-icon {
+  position: absolute;
+  top: -15px;
+  right: 10px;
+  background-color: #ffffff;
+}
