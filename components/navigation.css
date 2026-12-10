@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: #1f2937;
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+header {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
