@@ -2,6 +2,13 @@ h2 {
   margin: 10px 0;
 }
 
+h3 {
+  margin: 10px 13px;
+}
+p {
+  margin: 10px 13px;
+}
+
 .card {
   border: 1px solid #d1d5db;
   border-radius: 12px;
@@ -32,4 +39,30 @@ h2 {
   top: -15px;
   right: 10px;
   background-color: #ffffff;
+}
+
+.saved {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+/* تصميم البطاقة الواحدة */
+.saved-bookmark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px 16px;
+  background-color: #fafafa;
+  position: relative;
+}
+
+.saved-bookmark p {
+  margin: 0;
+  font-weight: bold;
 }
